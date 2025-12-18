@@ -1,0 +1,608 @@
+{
+  "title": "Curriculum Vitae",
+  "errors": {
+    "unexpected": "Something went wrong. Please try again.",
+    "network": "Network error. Please check your connection.",
+    "unauthorized": "Your session expired. Please log in again."
+  },
+  "skills": {
+    "heading": "Skills",
+    "mastery": {
+      "novice": "Novice",
+      "competent": "Competent",
+      "proficient": "Proficient",
+      "advanced": "Advanced",
+      "expert": "Expert"
+    },
+    "categories": {
+      "Databases": "Databases",
+      "Frontend": "Frontend",
+      "Backend": "Backend",
+      "Frontend technologies": "Frontend technologies",
+      "Programming languages": "Programming languages",
+      "Other": "Other"
+    }
+  },
+  "settings": {
+    "heading": "Settings",
+    "description": "Personalize your appearance and language",
+    "appearance": {
+      "title": "Appearance",
+      "options": {
+        "system": "Device settings",
+        "light": "Light",
+        "dark": "Dark"
+      }
+    },
+    "language": {
+      "title": "Language",
+      "options": {
+        "en": "English",
+        "ru": "Russian"
+      }
+    }
+  },
+  "errors": {
+    "unauthorized": "Your session expired. Please log in again.",
+    "network": "Network error. Please check your connection.",
+    "unexpected": "Something went wrong. Please try again."
+  },
+  "cvs": {
+    "heading": "CVs",
+    "actions": {
+      "create": "Create CV",
+      "details": "Details",
+      "delete": "Delete CV"
+    },
+    "states": {
+      "empty": "No CVs added yet.",
+      "searchEmpty": "No CVs match your search.",
+      "reset": "Reset search"
+    },
+    "table": {
+      "searchPlaceholder": "Search CVs",
+      "columns": {
+        "name": "Name",
+        "education": "Education",
+        "employee": "Employee"
+      }
+    },
+    "list": {
+      "columns": {
+        "name": "Name",
+        "education": "Education",
+        "employee": "Employee",
+        "emptyValue": "—"
+      }
+    },
+    "createModal": {
+      "title": "Create CV",
+      "labels": {
+        "name": "Name",
+        "education": "Education",
+        "description": "Description"
+      },
+      "errors": {
+        "nameRequired": "Name is required"
+      },
+      "actions": {
+        "create": "CREATE",
+        "cancel": "CANCEL"
+      }
+    },
+    "details": {
+      "tabs": {
+        "details": "Details",
+        "skills": "Skills",
+        "projects": "Projects",
+        "preview": "Preview"
+      },
+      "actions": {
+        "update": "UPDATE"
+      },
+      "placeholders": {
+        "skills": "CV Skills",
+        "projects": "CV Projects",
+        "preview": "CV Preview"
+      },
+      "notifications": {
+        "success": "CV updated successfully",
+        "error": "Failed to update CV"
+      }
+    },
+    "preview": {
+      "exportPdf": "EXPORT PDF",
+      "languagesHeading": "Language proficiency",
+      "domainsHeading": "Domains",
+      "professionalSkills": "Professional skills",
+      "projectsHeading": "Projects",
+      "projectRole": "Project Role",
+      "period": "Period",
+      "responsibilities": "Responsibilities",
+      "environment": "Environment",
+      "emptySkills": "Add skills to the CV to showcase them here.",
+      "experienceColumn": "Experience in years",
+      "lastUsedColumn": "Last used",
+      "summaryPlaceholder": "Use this space to highlight achievements, focus areas and the value you bring to teams.",
+      "dateUnknown": "N/A"
+    },
+    "projectsPage": {
+      "actions": {
+        "add": "ADD PROJECT",
+        "update": "Update project",
+        "remove": "Remove project",
+        "openMenu": "Open actions menu"
+      },
+      "search": {
+        "placeholder": "Search projects",
+        "reset": "Reset search",
+        "noResults": "No results found"
+      },
+      "states": {
+        "empty": {
+          "title": "No projects yet",
+          "description": "Start by adding a project to this CV."
+        },
+        "noResults": {
+          "title": "No results found",
+          "description": "Try another search, check the spelling or use a broader term"
+        }
+      },
+      "table": {
+        "columns": {
+          "name": "Name",
+          "domain": "Domain",
+          "startDate": "Start Date",
+          "endDate": "End Date",
+          "actions": "Actions"
+        },
+        "labels": {
+          "present": "Present"
+        },
+        "sort": {
+          "name": "Sort by name",
+          "domain": "Sort by domain",
+          "startDate": "Sort by start date",
+          "endDate": "Sort by end date"
+        }
+      },
+      "modal": {
+        "title": "Add project",
+        "createTitle": "Create project",
+        "updateTitle": "Update project",
+        "fields": {
+          "name": "Name",
+          "project": "Project",
+          "domain": "Domain",
+          "startDate": "Start Date",
+          "endDate": "End Date",
+          "description": "Description",
+          "environment": "Environment",
+          "environmentPlaceholder": "Add skill",
+          "responsibilities": "Responsibilities",
+          "responsibilitiesPlaceholder": "List Responsibilities"
+        },
+        "actions": {
+          "cancel": "CANCEL",
+          "submit": "ADD",
+          "create": "CREATE",
+          "update": "UPDATE"
+        }
+      },
+      "deleteModal": {
+        "title": "Remove project",
+        "message": "Are you sure you want to remove project <strong>{{name}}</strong>?"
+      }
+    },
+    "deleteModal": {
+      "title": "Delete CV",
+      "warning": "Are you sure you want to delete CV <strong>{{name}}</strong>?",
+      "cvName": "CV: {{name}}",
+      "actions": {
+        "delete": "DELETE",
+        "cancel": "CANCEL"
+      },
+      "notifications": {
+        "success": "CV deleted successfully"
+      }
+    }
+  },
+  "confirmDeleteModal": {
+    "actions": {
+      "delete": "DELETE",
+      "cancel": "CANCEL"
+    }
+  },
+  "languages": {
+    "heading": "Languages"
+  },
+  "projectsHeading": "Projects",
+  "users": {
+    "heading": "Employees",
+    "createUser": "Create user",
+    "table": {
+      "columns": {
+        "firstName": "First Name",
+        "lastName": "Last Name",
+        "email": "Email",
+        "department": "Department",
+        "position": "Position"
+      }
+    },
+    "actions": {
+      "profile": "Profile",
+      "update": "Update user",
+      "delete": "Delete user",
+      "openMenu": "Open actions"
+    },
+    "deleteModal": {
+      "title": "Delete user",
+      "warning": "Are you sure you want to delete this user? This action cannot be undone.",
+      "userLabel": "User: {{name}}",
+      "actions": {
+        "delete": "DELETE",
+        "cancel": "CANCEL"
+      },
+      "notifications": {
+        "error": "Failed to delete user. Please try again.",
+        "refreshError": "Deletion completed, but something went wrong."
+      },
+      "toast": "User deleted"
+    },
+    "details": {
+      "tabs": {
+        "profile": "Profile",
+        "skills": "Skills",
+        "languages": "Languages"
+      },
+      "unknownUser": "User {{id}}",
+      "placeholders": {
+        "profile": "Profile",
+        "skills": "Skills",
+        "languages": "Languages"
+      },
+      "profile": {
+        "heading": "Profile overview",
+        "empty": "No profile information is available yet.",
+        "notSet": "Not specified",
+        "memberSince": "A member since {{date}}",
+        "upload": {
+          "button": "Upload avatar image",
+          "hint": "png, jpg or gif no more than 0.5MB",
+          "selected": "Selected: {{file}}",
+          "maxSize": "Avatar must be no larger than 0.5MB."
+        },
+        "fields": {
+          "firstName": "First Name",
+          "lastName": "Last Name",
+          "department": "Department",
+          "position": "Position",
+          "email": "Email"
+        },
+        "selects": {
+          "departmentPlaceholder": "Department",
+          "positionPlaceholder": "Position",
+          "notProvided": "Not specified"
+        },
+        "actions": {
+          "update": "Update"
+        },
+        "notifications": {
+          "success": "Profile updated successfully.",
+          "error": "Unable to update profile. Please try again."
+        }
+      }
+    },
+    "search": {
+      "placeholder": "Search employees",
+      "reset": "Reset search",
+      "noResults": {
+        "title": "No results found",
+        "description": "Try another search, check the spelling or use a broader term"
+      },
+      "logout": "Logout"
+    },
+    "table": {
+      "columns": {
+        "firstName": "First Name",
+        "lastName": "Last Name",
+        "email": "Email",
+        "department": "Department",
+        "position": "Position"
+      }
+    }
+  },
+  "features": {
+    "createUserForm": {
+      "heading": "Create user",
+      "description": "Fill out the fields below to create a new Employee or Admin account.",
+      "roles": {
+        "employee": "Employee",
+        "admin": "Admin"
+      },
+      "labels": {
+        "email": "Email",
+        "password": "Password",
+        "firstName": "First Name",
+        "lastName": "Last Name",
+        "departmentId": "Department ID",
+        "positionId": "Position ID",
+        "role": "Role"
+      },
+      "placeholders": {
+        "email": "user@example.com",
+        "password": "Strong password",
+        "firstName": "First name",
+        "lastName": "Last name",
+        "numericId": "Numeric ID"
+      },
+      "buttons": {
+        "creating": "CREATING...",
+        "create": "CREATE"
+      },
+      "errors": {
+        "emailRequired": "Email is required",
+        "emailInvalid": "Invalid email address",
+        "passwordRequired": "Password is required",
+        "submitFailed": "Failed to create user. Please try again."
+      },
+      "notifications": {
+        "success": "User {{email}} created as {{role}}."
+      }
+    },
+    "loginForm": {
+      "labels": {
+        "email": "Email",
+        "password": "Password"
+      },
+      "placeholders": {
+        "email": "Enter your email",
+        "password": "Enter your password"
+      },
+      "buttons": {
+        "loggingIn": "LOGGING IN...",
+        "login": "LOG IN"
+      },
+      "errors": {
+        "emailRequired": "Email is required",
+        "emailInvalid": "Invalid email address",
+        "passwordRequired": "Password is required"
+      },
+      "forgotPassword": {
+        "emailMissing": "Please enter your email above so we know where to send the reset link.",
+        "emailInvalid": "Please enter a valid email address.",
+        "success": "If this email exists, we just sent password reset instructions.",
+        "genericError": "Unable to send reset instructions right now.",
+        "sending": "SENDING...",
+        "cta": "FORGOT PASSWORD"
+      }
+    },
+    "signupForm": {
+      "labels": {
+        "email": "Email",
+        "password": "Password"
+      },
+      "placeholders": {
+        "email": "Email",
+        "password": "Password"
+      },
+      "buttons": {
+        "creating": "CREATING ACCOUNT...",
+        "create": "CREATE ACCOUNT"
+      },
+      "errors": {
+        "emailRequired": "Email is required",
+        "emailInvalid": "Invalid email address",
+        "passwordRequired": "Password is required"
+      },
+      "links": {
+        "haveAccount": "I HAVE AN ACCOUNT"
+      }
+    },
+    "resetPassword": {
+      "headings": {
+        "title": "Reset password",
+        "subtitle": "Enter a new password to finish the reset flow"
+      },
+      "labels": {
+        "password": "New password",
+        "confirmPassword": "Confirm password"
+      },
+      "placeholders": {
+        "password": "Enter your new password",
+        "confirmPassword": "Repeat the new password"
+      },
+      "buttons": {
+        "updating": "UPDATING...",
+        "submit": "SET NEW PASSWORD"
+      },
+      "errors": {
+        "passwordRequired": "Password is required",
+        "passwordLength": "Password must contain at least 5 characters.",
+        "confirmRequired": "Please confirm your password",
+        "passwordMismatch": "Passwords do not match."
+      },
+      "feedback": {
+        "missingToken": "Reset token is missing or invalid. Please request a new email.",
+        "success": "Password updated successfully. You can now log in with the new password.",
+        "genericError": "Unable to reset password right now."
+      }
+    },
+    "skills": {
+      "page": {
+        "actions": {
+          "add": "Add Skill",
+          "delete": "Remove Skills"
+        }
+      },
+      "common": {
+        "confirm": "CONFIRM",
+        "cancel": "CANCEL"
+      },
+      "addForm": {
+        "title": "Add skill",
+        "labels": {
+          "name": "Skill name",
+          "category": "Category",
+          "skill": "Skill",
+          "mastery": "Skill mastery"
+        },
+        "placeholders": {
+          "name": "Enter skill name",
+          "selectSkill": "Select a skill"
+        },
+        "errors": {
+          "nameRequired": "Skill name is required",
+          "categoryRequired": "Category is required",
+          "categoryInvalid": "Invalid category ID",
+          "skillRequired": "Skill is required",
+          "masteryRequired": "Mastery level is required"
+        }
+      },
+      "updateForm": {
+        "title": "Update skill",
+        "labels": {
+          "selectSkill": "Select Skill",
+          "skillName": "New Skill Name",
+          "category": "Category (optional)"
+        },
+        "placeholders": {
+          "selectSkill": "Select a skill...",
+          "skillName": "Enter new skill name",
+          "category": "Keep current category"
+        },
+        "errors": {
+          "skillRequired": "Please select a skill",
+          "nameRequired": "Skill name is required",
+          "categoryInvalid": "Invalid category ID"
+        }
+      },
+      "deleteModal": {
+        "title": "Remove skill",
+        "warning": "Are you sure you want to delete this skill? This action cannot be undone."
+      }
+    },
+    "languages": {
+      "page": {
+        "actions": {
+          "add": "Add Language",
+          "delete": "Remove Languages"
+        }
+      },
+      "common": {
+        "confirm": "CONFIRM",
+        "cancel": "CANCEL"
+      },
+      "addForm": {
+        "title": "Add language",
+        "labels": {
+          "language": "Language",
+          "proficiency": "Language proficiency"
+        },
+        "errors": {
+          "languageRequired": "Language is required",
+          "proficiencyRequired": "Proficiency is required"
+        }
+      },
+      "levels": {
+        "A1": "A1",
+        "A2": "A2",
+        "B1": "B1",
+        "B2": "B2",
+        "C1": "C1",
+        "C2": "C2",
+        "Native": "Native"
+      }
+    },
+    "authPage": {
+      "tabs": {
+        "login": "LOG IN",
+        "signup": "SIGN UP"
+      },
+      "loginPage": {
+        "title": "Welcome back",
+        "subtitle": "Hello again! Log in to continue"
+      },
+      "signupPage": {
+        "title": "Register now",
+        "subtitle": "Welcome! Sign up to continue"
+      }
+    },
+    "sidebar": {
+      "menu": {
+        "employees": "Employees",
+        "projects": "Projects",
+        "cvs": "CVs",
+        "departments": "Departments",
+        "positions": "Positions",
+        "skills": "Skills",
+        "languages": "Languages"
+      },
+      "avatar": {
+        "initials": "R",
+        "name": "Rostislav Harlanov"
+      },
+      "aria": {
+        "expand": "Expand sidebar",
+        "collapse": "Collapse sidebar"
+      },
+      "userMenu": {
+        "profile": "Profile",
+        "settings": "Settings",
+        "logout": "Logout"
+      }
+    }
+  },
+  "admin": {
+    "skills": {
+      "heading": "Skills",
+      "actions": {
+        "create": "CREATE SKILL"
+      },
+      "search": {
+        "placeholder": "Search"
+      },
+      "table": {
+        "columns": {
+          "name": "Name",
+          "type": "Type",
+          "category": "Category"
+        },
+        "actions": {
+          "update": "Update",
+          "remove": "Remove",
+          "ariaLabel": "Skill actions"
+        },
+        "empty": "No skills found"
+      },
+      "form": {
+        "createTitle": "Create Skill",
+        "updateTitle": "Update Skill",
+        "create": "CREATE",
+        "confirm": "CONFIRM",
+        "cancel": "CANCEL",
+        "labels": {
+          "name": "Name",
+          "type": "Type",
+          "category": "Category"
+        },
+        "errors": {
+          "nameRequired": "Name is required",
+          "typeRequired": "Type is required",
+          "categoryRequired": "Category is required"
+        }
+      },
+      "messages": {
+        "createSuccess": "Skill created successfully",
+        "updateSuccess": "Skill updated successfully",
+        "deleteSuccess": "Skill deleted successfully",
+        "deleteError": "Failed to delete skill",
+        "deleteConfirm": "Are you sure you want to delete skill {{name}}?"
+      },
+      "deleteModal": {
+        "title": "Delete Skill",
+        "message": "Are you sure you want to delete <strong>{{name}}</strong>?"
+      }
+    }
+  }
+}

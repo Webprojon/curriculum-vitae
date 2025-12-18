@@ -1,0 +1,608 @@
+{
+  "title": "Резюме",
+  "errors": {
+    "unexpected": "Что-то пошло не так. Попробуйте ещё раз.",
+    "network": "Ошибка сети. Проверьте подключение к интернету.",
+    "unauthorized": "Сессия истекла. Пожалуйста, войдите снова."
+  },
+  "skills": {
+    "heading": "Навыки",
+    "mastery": {
+      "novice": "Новичок",
+      "competent": "Компетентный",
+      "proficient": "Уверенный",
+      "advanced": "Продвинутый",
+      "expert": "Эксперт"
+    },
+    "categories": {
+      "Databases": "Базы данных",
+      "Frontend": "Фронтенд",
+      "Backend": "Бэкенд",
+      "Frontend technologies": "Фронтенд технологии",
+      "Programming languages": "Языки программирования",
+      "Other": "Другое"
+    }
+  },
+  "settings": {
+    "heading": "Настройки",
+    "description": "Настройте тему и язык интерфейса",
+    "appearance": {
+      "title": "Внешний вид",
+      "options": {
+        "system": "Как в системе",
+        "light": "Светлая тема",
+        "dark": "Тёмная тема"
+      }
+    },
+    "language": {
+      "title": "Язык",
+      "options": {
+        "en": "Английский",
+        "ru": "Русский"
+      }
+    }
+  },
+  "errors": {
+    "unauthorized": "Сессия истекла. Пожалуйста, войдите снова.",
+    "network": "Ошибка сети. Проверьте подключение.",
+    "unexpected": "Что-то пошло не так. Попробуйте ещё раз."
+  },
+  "cvs": {
+    "heading": "Резюме",
+    "actions": {
+      "create": "Создать резюме",
+      "details": "Детали",
+      "delete": "Удалить резюме"
+    },
+    "states": {
+      "empty": "Пока нет резюме.",
+      "searchEmpty": "Ничего не найдено.",
+      "reset": "Сбросить поиск"
+    },
+    "table": {
+      "searchPlaceholder": "Поиск резюме",
+      "columns": {
+        "name": "Название",
+        "education": "Образование",
+        "employee": "Сотрудник"
+      }
+    },
+    "list": {
+      "columns": {
+        "name": "Имя",
+        "education": "Образование",
+        "employee": "Сотрудник",
+        "emptyValue": "—"
+      }
+    },
+    "createModal": {
+      "title": "Создать резюме",
+      "labels": {
+        "name": "Название",
+        "education": "Образование",
+        "description": "Описание"
+      },
+      "errors": {
+        "nameRequired": "Введите название"
+      },
+      "actions": {
+        "create": "СОЗДАТЬ",
+        "cancel": "ОТМЕНА"
+      }
+    },
+    "details": {
+      "tabs": {
+        "details": "Детали",
+        "skills": "Навыки",
+        "projects": "Проекты",
+        "preview": "Предпросмотр"
+      },
+      "actions": {
+        "update": "ОБНОВИТЬ"
+      },
+      "placeholders": {
+        "skills": "Навыки резюме",
+        "projects": "Проекты резюме",
+        "preview": "Предпросмотр резюме"
+      },
+      "notifications": {
+        "success": "Резюме успешно обновлено",
+        "error": "Не удалось обновить резюме"
+      }
+    },
+    "preview": {
+      "exportPdf": "ЭКСПОРТИРОВАТЬ PDF",
+      "languagesHeading": "Владение языками",
+      "domainsHeading": "Домены",
+      "professionalSkills": "Профессиональные навыки",
+      "projectsHeading": "Проекты",
+      "projectRole": "Роль в проекте",
+      "period": "Период",
+      "responsibilities": "Обязанности",
+      "environment": "Технологии",
+      "emptySkills": "Добавьте навыки в резюме, чтобы показать их здесь.",
+      "experienceColumn": "Опыт (лет)",
+      "lastUsedColumn": "Последнее использование",
+      "summaryPlaceholder": "Используйте этот блок, чтобы описать достижения, сильные стороны и ценность для команды.",
+      "dateUnknown": "Н/Д"
+    },
+    "projectsPage": {
+      "actions": {
+        "add": "ДОБАВИТЬ ПРОЕКТ",
+        "update": "Обновить",
+        "remove": "Удалить",
+        "openMenu": "Открыть меню действий"
+      },
+      "search": {
+        "placeholder": "Поиск проектов",
+        "reset": "Сбросить поиск",
+        "noResults": "Ничего не найдено"
+      },
+      "states": {
+        "empty": {
+          "title": "Проектов пока нет",
+          "description": "Добавьте первый проект в это резюме."
+        },
+        "noResults": {
+          "title": "Ничего не найдено",
+          "description": "Попробуйте изменить запрос, проверьте написание или используйте более общий термин"
+        }
+      },
+      "table": {
+        "columns": {
+          "name": "Название",
+          "domain": "Домен",
+          "startDate": "Дата начала",
+          "endDate": "Дата окончания",
+          "actions": "Действия"
+        },
+        "labels": {
+          "present": "По настоящее время"
+        },
+        "sort": {
+          "name": "Сортировать по названию",
+          "domain": "Сортировать по домену",
+          "startDate": "Сортировать по дате начала",
+          "endDate": "Сортировать по дате окончания"
+        }
+      },
+      "modal": {
+        "title": "Добавить проект",
+        "createTitle": "Создать проект",
+        "updateTitle": "Обновить проект",
+        "fields": {
+          "name": "Название",
+          "project": "Проект",
+          "domain": "Домен",
+          "startDate": "Дата начала",
+          "endDate": "Дата окончания",
+          "description": "Описание",
+          "environment": "Технологии",
+          "environmentPlaceholder": "Добавить навык",
+          "responsibilities": "Обязанности",
+          "responsibilitiesPlaceholder": "Список обязанностей"
+        },
+        "actions": {
+          "cancel": "ОТМЕНА",
+          "submit": "ДОБАВИТЬ",
+          "create": "СОЗДАТЬ",
+          "update": "ОБНОВИТЬ"
+        }
+      },
+      "deleteModal": {
+        "title": "Удалить",
+        "message": "Вы уверены, что хотите удалить проект <strong>{{name}}</strong>?"
+      }
+    },
+    "deleteModal": {
+      "title": "Удалить резюме",
+      "warning": "Вы уверены, что хотите удалить резюме <strong>{{name}}</strong>?",
+      "cvName": "Резюме: {{name}}",
+      "actions": {
+        "delete": "УДАЛИТЬ",
+        "cancel": "ОТМЕНА"
+      },
+      "notifications": {
+        "success": "Резюме успешно удалено"
+      }
+    }
+  },
+  "confirmDeleteModal": {
+    "actions": {
+      "delete": "УДАЛИТЬ",
+      "cancel": "ОТМЕНА"
+    }
+  },
+  "languages": {
+    "heading": "Языки"
+  },
+  "projectsHeading": "Проекты",
+  "users": {
+    "heading": "Сотрудники",
+    "createUser": "Создать пользователя",
+    "table": {
+      "columns": {
+        "firstName": "Имя",
+        "lastName": "Фамилия",
+        "email": "Email",
+        "department": "Отдел",
+        "position": "Должность"
+      }
+    },
+    "actions": {
+      "profile": "Профиль",
+      "update": "Обновить пользователя",
+      "delete": "Удалить пользователя",
+      "openMenu": "Открыть действия"
+    },
+    "deleteModal": {
+      "title": "Удалить пользователя",
+      "warning": "Вы уверены, что хотите удалить этого пользователя? Это действие нельзя отменить.",
+      "userLabel": "Пользователь: {{name}}",
+      "actions": {
+        "delete": "УДАЛИТЬ",
+        "cancel": "ОТМЕНА"
+      },
+      "notifications": {
+        "error": "Не удалось удалить пользователя. Попробуйте ещё раз.",
+        "refreshError": "Удаление завершилось, но после этого произошла ошибка."
+      },
+      "toast": "Пользователь удалён"
+    },
+    "details": {
+      "tabs": {
+        "profile": "Профиль",
+        "skills": "Навыки",
+        "languages": "Языки"
+      },
+      "unknownUser": "Пользователь {{id}}",
+      "placeholders": {
+        "profile": "Профиль",
+        "skills": "Навыки",
+        "languages": "Языки"
+      },
+      "profile": {
+        "heading": "Информация о профиле",
+        "empty": "Информация о профиле пока недоступна.",
+        "notSet": "Не указано",
+        "memberSince": "В команде с {{date}}",
+        "upload": {
+          "button": "Загрузить аватар",
+          "hint": "png, jpg или gif до 0.5MB",
+          "selected": "Выбрано: {{file}}",
+          "maxSize": "Размер аватара не должен превышать 0.5MB."
+        },
+        "fields": {
+          "firstName": "Имя",
+          "lastName": "Фамилия",
+          "department": "Отдел",
+          "position": "Должность",
+          "email": "Email"
+        },
+        "selects": {
+          "departmentPlaceholder": "Отдел",
+          "positionPlaceholder": "Должность",
+          "notProvided": "Не указано"
+        },
+        "actions": {
+          "update": "Обновить"
+        },
+        "notifications": {
+          "success": "Профиль успешно обновлён.",
+          "error": "Не удалось обновить профиль. Попробуйте позже."
+        }
+      }
+    },
+    "search": {
+      "placeholder": "Поиск сотрудников",
+      "reset": "Сбросить поиск",
+      "noResults": {
+        "title": "Ничего не найдено",
+        "description": "Попробуйте другой запрос, проверьте правописание или используйте более общий термин"
+      },
+      "logout": "Выйти"
+    },
+    "table": {
+      "columns": {
+        "firstName": "Имя",
+        "lastName": "Фамилия",
+        "email": "Email",
+        "department": "Отдел",
+        "position": "Должность"
+      }
+    }
+  },
+  "features": {
+    "createUserForm": {
+      "heading": "Создание пользователя",
+      "description": "Заполните поля ниже, чтобы создать нового сотрудника или администратора.",
+      "roles": {
+        "employee": "Сотрудник",
+        "admin": "Админ"
+      },
+      "labels": {
+        "email": "Email",
+        "password": "Пароль",
+        "firstName": "Имя",
+        "lastName": "Фамилия",
+        "departmentId": "ID отдела",
+        "positionId": "ID позиции",
+        "role": "Роль"
+      },
+      "placeholders": {
+        "email": "user@example.com",
+        "password": "Надёжный пароль",
+        "firstName": "Имя",
+        "lastName": "Фамилия",
+        "numericId": "Числовой ID"
+      },
+      "buttons": {
+        "creating": "СОЗДАНИЕ...",
+        "create": "СОЗДАТЬ"
+      },
+      "errors": {
+        "emailRequired": "Введите email",
+        "emailInvalid": "Некорректный email",
+        "passwordRequired": "Введите пароль",
+        "submitFailed": "Не удалось создать пользователя. Попробуйте ещё раз."
+      },
+      "notifications": {
+        "success": "Пользователь {{email}} создан с ролью {{role}}."
+      }
+    },
+    "loginForm": {
+      "labels": {
+        "email": "Email",
+        "password": "Пароль"
+      },
+      "placeholders": {
+        "email": "Введите email",
+        "password": "Введите пароль"
+      },
+      "buttons": {
+        "loggingIn": "ВХОД...",
+        "login": "ВОЙТИ"
+      },
+      "errors": {
+        "emailRequired": "Введите email",
+        "emailInvalid": "Некорректный email",
+        "passwordRequired": "Введите пароль"
+      },
+      "forgotPassword": {
+        "emailMissing": "Введите email, чтобы мы знали, куда отправить письмо.",
+        "emailInvalid": "Укажите корректный email.",
+        "success": "Если такой email существует, мы отправили инструкции по сбросу.",
+        "genericError": "Не удалось отправить письмо. Попробуйте позже.",
+        "sending": "ОТПРАВКА...",
+        "cta": "ЗАБЫЛ ПАРОЛЬ"
+      }
+    },
+    "signupForm": {
+      "labels": {
+        "email": "Email",
+        "password": "Пароль"
+      },
+      "placeholders": {
+        "email": "Email",
+        "password": "Пароль"
+      },
+      "buttons": {
+        "creating": "СОЗДАНИЕ АККАУНТА...",
+        "create": "СОЗДАТЬ АККАУНТ"
+      },
+      "errors": {
+        "emailRequired": "Введите email",
+        "emailInvalid": "Некорректный email",
+        "passwordRequired": "Введите пароль"
+      },
+      "links": {
+        "haveAccount": "У МЕНЯ УЖЕ ЕСТЬ АККАУНТ"
+      }
+    },
+    "resetPassword": {
+      "headings": {
+        "title": "Сброс пароля",
+        "subtitle": "Введите новый пароль, чтобы завершить процесс"
+      },
+      "labels": {
+        "password": "Новый пароль",
+        "confirmPassword": "Подтверждение пароля"
+      },
+      "placeholders": {
+        "password": "Введите новый пароль",
+        "confirmPassword": "Повторите новый пароль"
+      },
+      "buttons": {
+        "updating": "ОБНОВЛЕНИЕ...",
+        "submit": "УСТАНОВИТЬ ПАРОЛЬ"
+      },
+      "errors": {
+        "passwordRequired": "Введите пароль",
+        "passwordLength": "Пароль должен содержать минимум 5 символов.",
+        "confirmRequired": "Подтвердите пароль",
+        "passwordMismatch": "Пароли не совпадают."
+      },
+      "feedback": {
+        "missingToken": "Токен отсутствует или недействителен. Запросите письмо ещё раз.",
+        "success": "Пароль успешно обновлён. Теперь вы можете войти.",
+        "genericError": "Не удалось сбросить пароль. Попробуйте позже."
+      }
+    },
+    "skills": {
+      "page": {
+        "actions": {
+          "add": "Добавить",
+          "delete": "Удалить"
+        }
+      },
+      "common": {
+        "confirm": "ПОДТВЕРДИТЬ",
+        "cancel": "ОТМЕНА"
+      },
+      "addForm": {
+        "title": "Добавить навык",
+        "labels": {
+          "name": "Название навыка",
+          "category": "Категория",
+          "skill": "Навык",
+          "mastery": "Уровень мастерства"
+        },
+        "placeholders": {
+          "name": "Введите название",
+          "selectSkill": "Выберите навык"
+        },
+        "errors": {
+          "nameRequired": "Введите название навыка",
+          "categoryRequired": "Выберите категорию",
+          "categoryInvalid": "Некорректный ID категории",
+          "skillRequired": "Выберите навык",
+          "masteryRequired": "Выберите уровень мастерства"
+        }
+      },
+      "updateForm": {
+        "title": "Обновить навык",
+        "labels": {
+          "selectSkill": "Выберите навык",
+          "skillName": "Новое название",
+          "category": "Категория (опционально)"
+        },
+        "placeholders": {
+          "selectSkill": "Выберите навык...",
+          "skillName": "Введите новое название",
+          "category": "Оставить текущую категорию"
+        },
+        "errors": {
+          "skillRequired": "Выберите навык",
+          "nameRequired": "Введите название навыка",
+          "categoryInvalid": "Некорректный ID категории"
+        }
+      },
+      "deleteModal": {
+        "title": "Удалить навык",
+        "warning": "Вы уверены, что хотите удалить этот навык? Это действие необратимо."
+      }
+    },
+    "languages": {
+      "page": {
+        "actions": {
+          "add": "Добавить язык",
+          "delete": "Удалить языки"
+        }
+      },
+      "common": {
+        "confirm": "ПОДТВЕРДИТЬ",
+        "cancel": "ОТМЕНА"
+      },
+      "addForm": {
+        "title": "Добавить язык",
+        "labels": {
+          "language": "Язык",
+          "proficiency": "Уровень владения"
+        },
+        "errors": {
+          "languageRequired": "Укажите язык",
+          "proficiencyRequired": "Выберите уровень владения"
+        }
+      },
+      "levels": {
+        "A1": "A1",
+        "A2": "A2",
+        "B1": "B1",
+        "B2": "B2",
+        "C1": "C1",
+        "C2": "C2",
+        "Native": "Родной"
+      }
+    },
+    "authPage": {
+      "tabs": {
+        "login": "ВОЙТИ",
+        "signup": "РЕГИСТРАЦИЯ"
+      },
+      "loginPage": {
+        "title": "С возвращением",
+        "subtitle": "Здравствуйте! Войдите, чтобы продолжить"
+      },
+      "signupPage": {
+        "title": "Зарегистрируйтесь",
+        "subtitle": "Добро пожаловать! Создайте аккаунт, чтобы продолжить"
+      }
+    },
+    "sidebar": {
+      "menu": {
+        "employees": "Сотрудники",
+        "projects": "Проекты",
+        "cvs": "Резюме",
+        "departments": "Отделы",
+        "positions": "Должности",
+        "skills": "Навыки",
+        "languages": "Языки"
+      },
+      "avatar": {
+        "initials": "R",
+        "name": "Ростислав Харланов"
+      },
+      "aria": {
+        "expand": "Раскрыть боковую панель",
+        "collapse": "Свернуть боковую панель"
+      },
+      "userMenu": {
+        "profile": "Профиль",
+        "settings": "Настройки",
+        "logout": "Выйти"
+      }
+    }
+  },
+  "admin": {
+    "skills": {
+      "heading": "Навыки",
+      "actions": {
+        "create": "СОЗДАТЬ НАВЫК"
+      },
+      "search": {
+        "placeholder": "Поиск"
+      },
+      "table": {
+        "columns": {
+          "name": "Название",
+          "type": "Тип",
+          "category": "Категория"
+        },
+        "actions": {
+          "update": "Обновить",
+          "remove": "Удалить",
+          "ariaLabel": "Действия с навыком"
+        },
+        "empty": "Навыки не найдены"
+      },
+      "form": {
+        "createTitle": "Создать навык",
+        "updateTitle": "Обновить навык",
+        "create": "СОЗДАТЬ",
+        "confirm": "ПОДТВЕРДИТЬ",
+        "cancel": "ОТМЕНА",
+        "labels": {
+          "name": "Название",
+          "type": "Тип",
+          "category": "Категория"
+        },
+        "errors": {
+          "nameRequired": "Введите название",
+          "typeRequired": "Выберите тип",
+          "categoryRequired": "Выберите категорию"
+        }
+      },
+      "messages": {
+        "createSuccess": "Навык успешно создан",
+        "updateSuccess": "Навык успешно обновлён",
+        "deleteSuccess": "Навык успешно удалён",
+        "deleteError": "Не удалось удалить навык",
+        "deleteConfirm": "Вы уверены, что хотите удалить навык {{name}}?"
+      },
+      "deleteModal": {
+        "title": "Удалить навык",
+        "message": "Вы уверены, что хотите удалить <strong>{{name}}</strong>?"
+      }
+    }
+  }
+}
